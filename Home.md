@@ -22,17 +22,17 @@ Voting in elections in most, if not all, societies is supposed to be anonymous. 
 
 ---
 
-* Deployment Guide
-  * Atlas MongoDB Setup
-  * Amazon SES Setup
-  * Amazon EC2 Setup
-  * Installation Guide
-* Future Development
-  * Known Limitations
-  * MoSCoW (Must/Should/Could/Won't have)
-* Project Management
-  * Kanban
-  * Issues
-  * Contribution Guidelines
+* [[Deployment Guide]]
+  * [[Atlas MongoDB Setup]]
+  * [[Amazon SES Setup]]
+  * [[Amazon EC2 Setup]]
+  * [[Installation Guide]]
+* [[Future Development]]
+  * [[Known Limitations]]
+  * [[MoSCoW (Must/Should/Could/Won't have)]]
+* [[Project Management]]
+  * [Kanban](https://github.com/Crackchester/online-voting/projects)
+  * [Issues](https://github.com/Crackchester/online-voting/issues)
+  * [[Contribution Guidelines]]
 
 
