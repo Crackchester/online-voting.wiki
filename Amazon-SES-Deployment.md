@@ -1,0 +1,3 @@
+In order for our platform to work, we want to be able to send emails to voters using the platform. We could set up our own platform for this, and there are 100 different solutions for doing so, but if we want to get past the majority of filters, and if we want to keep things as integrated and simple as possible, then Amazon's Simple Email Service (SES) is the way to go.
+
+There are a number of things to known about SES. First is that although you can sign up for it right away, you cannot send emails to just anyone right away. There is an application process that takes a few days to complete, but it is very straightforward and leads to very reputable emails. I supply a sample email at the end of this page that you can use as a template for submitting your own request.
